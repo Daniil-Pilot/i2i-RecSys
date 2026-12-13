@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" role="img" aria-label="Avito i2i recommendation system">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#11263b"/><stop offset="1" stop-color="#254d61"/></linearGradient></defs>
+<rect width="1200" height="280" rx="18" fill="url(#bg)"/>
+<circle cx="1030" cy="52" r="180" fill="#fff" opacity=".035"/><circle cx="1080" cy="280" r="165" fill="#7dd7c8" opacity=".06"/>
+<text x="64" y="65" fill="#83d6c8" font-family="Arial,sans-serif" font-size="19" font-weight="bold" letter-spacing="3">RECOMMENDER SYSTEMS · AVITO</text>
+<text x="64" y="137" fill="#ffffff" font-family="Arial,sans-serif" font-size="48" font-weight="bold">Item-to-item рекомендации</text>
+<text x="64" y="188" fill="#c4d6df" font-family="Arial,sans-serif" font-size="22">От истории действий к ранжированному списку объявлений</text>
+<rect x="65" y="220" width="240" height="3" rx="2" fill="#83d6c8"/>
+</svg>
